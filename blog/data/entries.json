@@ -1,7 +1,52 @@
 {
-  "generatedAt": "2026-10-12T14:38:02Z",
+  "generatedAt": "2026-11-02T22:46:36Z",
   "sourcePolicy": "Official FDA and Federal Register sources only. Entries are informational summaries with direct source links.",
   "entries": [
+    {
+      "date": "2026-10-30",
+      "displayDate": "Oct 30, 2026",
+      "title": "Mammography Quality Standards Act (MQSA) and MQSA Program",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.fda.gov/radiation-emitting-products/mammography-quality-standards-act-mqsa-and-mqsa-program",
+      "source": "FDA CDRH",
+      "topic": "Quality systems"
+    },
+    {
+      "date": "2026-10-29",
+      "displayDate": "Oct 29, 2026",
+      "title": "Federal Register: Medical Devices; Radiology Devices; Classification of the Radiology Software for Referral of Findings Related to Fibrotic Lung Disease",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.federalregister.gov/d/2026-22180",
+      "source": "FDA CDRH",
+      "topic": "Digital health"
+    },
+    {
+      "date": "2026-10-29",
+      "displayDate": "Oct 29, 2026",
+      "title": "Federal Register: Medical Devices; General and Plastic Surgery Devices; Classification of the Software-Aided Adjunctive Diagnostic Device for Use by Physicians on Lesions Suspicious for Skin Cancer",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.federalregister.gov/d/2026-22179",
+      "source": "FDA CDRH",
+      "topic": "Digital health"
+    },
+    {
+      "date": "2026-10-27",
+      "displayDate": "Oct 27, 2026",
+      "title": "Electronic Submission Template for Investigational Device Exemption (IDE) Applications - Draft Guidance for Sponsors and Food and Drug Administration Staff",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/electronic-submission-template-investigational-device-exemption-ide-applications",
+      "source": "FDA CDRH",
+      "topic": "FDA guidance"
+    },
+    {
+      "date": "2026-10-27",
+      "displayDate": "Oct 27, 2026",
+      "title": "Federal Register: Electronic Submission Template for Investigational Device Exemption (IDE) Applications; Draft Guidance for Sponsors and Food and Drug Administration Staff; Availability",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.federalregister.gov/public-inspection/2026-21953/guidance-electronic-submission-template-for-investigational-device-exemption-applications",
+      "source": "FDA CDRH",
+      "topic": "FDA guidance"
+    },
     {
       "date": "2026-10-01",
       "displayDate": "Oct 1, 2026",
@@ -201,5 +246,5 @@
       "topic": "Digital health"
     }
   ],
-  "lastCheckedAt": "2026-10-26T19:56:32Z"
+  "lastCheckedAt": "2026-11-02T22:46:36Z"
 }
