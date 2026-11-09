@@ -1,7 +1,61 @@
 {
-  "generatedAt": "2026-11-02T22:46:36Z",
+  "generatedAt": "2026-11-09T23:25:58Z",
   "sourcePolicy": "Official FDA and Federal Register sources only. Entries are informational summaries with direct source links.",
   "entries": [
+    {
+      "date": "2026-11-09",
+      "displayDate": "Nov 9, 2026",
+      "title": "Validation of Certain In Vitro Diagnostic Devices for Emerging Pathogens During a Section 564 Declared Emergency - Guidance for Industry and Food and Drug Administration Staff",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/validation-certain-in-vitro-diagnostic-devices-emerging-pathogens-during-section-564-declared-emergency",
+      "source": "FDA CDRH",
+      "topic": "Quality systems"
+    },
+    {
+      "date": "2026-11-09",
+      "displayDate": "Nov 9, 2026",
+      "title": "Federal Register: Validation of Certain In Vitro Diagnostic Devices for Emerging Pathogens during a Section 564 Declared Emergency",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.federalregister.gov/d/2026-22883",
+      "source": "FDA CDRH",
+      "topic": "Quality systems"
+    },
+    {
+      "date": "2026-11-05",
+      "displayDate": "Nov 5, 2026",
+      "title": "Quality Management System Regulation – Frequently Asked Questions",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.fda.gov/medical-devices/quality-management-system-regulation-qmsr/quality-management-system-regulation-frequently-asked-questions",
+      "source": "FDA CDRH",
+      "topic": "Quality systems"
+    },
+    {
+      "date": "2026-11-05",
+      "displayDate": "Nov 5, 2026",
+      "title": "Medical Device Cybersecurity",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.fda.gov/medical-devices/medical-device-cybersecurity",
+      "source": "FDA CDRH",
+      "topic": "Digital health"
+    },
+    {
+      "date": "2026-11-04",
+      "displayDate": "Nov 4, 2026",
+      "title": "Federal Register: Hematology and Pathology Devices; Classification of the Digital Cervical Cytology Slide Imaging System with Artificial Intelligence Algorithm",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.federalregister.gov/d/2026-22593",
+      "source": "FDA CDRH",
+      "topic": "Digital health"
+    },
+    {
+      "date": "2026-11-04",
+      "displayDate": "Nov 4, 2026",
+      "title": "Federal Register: Neurological Devices; Classification of the Prognostic Assessment Software of Mild Cognitive Impairment",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.federalregister.gov/d/2026-22590",
+      "source": "FDA CDRH",
+      "topic": "Digital health"
+    },
     {
       "date": "2026-10-30",
       "displayDate": "Oct 30, 2026",
@@ -246,5 +300,5 @@
       "topic": "Digital health"
     }
   ],
-  "lastCheckedAt": "2026-11-02T22:46:36Z"
+  "lastCheckedAt": "2026-11-09T23:25:58Z"
 }
