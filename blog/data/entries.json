@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-09T23:25:58Z",
+  "generatedAt": "2026-11-16T23:23:27Z",
   "sourcePolicy": "Official FDA and Federal Register sources only. Entries are informational summaries with direct source links.",
   "entries": [
     {
@@ -246,6 +246,15 @@
       "topic": "Quality systems"
     },
     {
+      "date": "2026-08-21",
+      "displayDate": "Aug 21, 2026",
+      "title": "Participants Selected for TEMPO for Digital Health Devices Pilot",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.fda.gov/medical-devices/tempo-digital-health-devices-pilot/participants-selected-tempo-digital-health-devices-pilot",
+      "source": "FDA CDRH",
+      "topic": "Digital health"
+    },
+    {
       "date": "2026-08-03",
       "displayDate": "Aug 3, 2026",
       "title": "Content of Human Factors Information in Medical Device Marketing Submissions",
@@ -300,5 +309,5 @@
       "topic": "Digital health"
     }
   ],
-  "lastCheckedAt": "2026-11-09T23:25:58Z"
+  "lastCheckedAt": "2026-11-16T23:23:27Z"
 }
