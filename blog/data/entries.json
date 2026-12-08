@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-11-16T23:23:27Z",
+  "generatedAt": "2026-12-08T03:31:23Z",
   "sourcePolicy": "Official FDA and Federal Register sources only. Entries are informational summaries with direct source links.",
   "entries": [
+    {
+      "date": "2026-12-07",
+      "displayDate": "Dec 7, 2026",
+      "title": "Mammography Quality Standards Act (MQSA) National Statistics",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.fda.gov/radiation-emitting-products/mammography-information-patients/mammography-quality-standards-act-mqsa-national-statistics",
+      "source": "FDA CDRH",
+      "topic": "Quality systems"
+    },
     {
       "date": "2026-11-09",
       "displayDate": "Nov 9, 2026",
@@ -309,5 +318,5 @@
       "topic": "Digital health"
     }
   ],
-  "lastCheckedAt": "2026-12-01T04:41:19Z"
+  "lastCheckedAt": "2026-12-08T03:31:23Z"
 }

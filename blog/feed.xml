@@ -6,6 +6,13 @@
     <description>Source-linked public updates relevant to validation and quality.</description>
     <language>en-us</language>
     <item>
+      <title>Mammography Quality Standards Act (MQSA) National Statistics</title>
+      <link>https://www.fda.gov/radiation-emitting-products/mammography-information-patients/mammography-quality-standards-act-mqsa-national-statistics</link>
+      <guid isPermaLink="true">https://www.fda.gov/radiation-emitting-products/mammography-information-patients/mammography-quality-standards-act-mqsa-national-statistics</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.</description>
+    </item>
+    <item>
       <title>Validation of Certain In Vitro Diagnostic Devices for Emerging Pathogens During a Section 564 Declared Emergency - Guidance for Industry and Food and Drug Administration Staff</title>
       <link>https://www.fda.gov/regulatory-information/search-fda-guidance-documents/validation-certain-in-vitro-diagnostic-devices-emerging-pathogens-during-section-564-declared-emergency</link>
       <guid isPermaLink="true">https://www.fda.gov/regulatory-information/search-fda-guidance-documents/validation-certain-in-vitro-diagnostic-devices-emerging-pathogens-during-section-564-declared-emergency</guid>
@@ -137,13 +144,6 @@
       <guid isPermaLink="true">https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices</guid>
       <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
       <description>The public list provides a current reference point for AI-enabled devices authorized for marketing in the United States.</description>
-    </item>
-    <item>
-      <title>Medical Devices that Incorporate Sensor-based Digital Health Technology</title>
-      <link>https://www.fda.gov/medical-devices/digital-health-center-excellence/medical-devices-incorporate-sensor-based-digital-health-technology</link>
-      <guid isPermaLink="true">https://www.fda.gov/medical-devices/digital-health-center-excellence/medical-devices-incorporate-sensor-based-digital-health-technology</guid>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
-      <description>FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.</description>
     </item>
   </channel>
 </rss>
