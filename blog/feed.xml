@@ -111,6 +111,13 @@
       <description>FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.</description>
     </item>
     <item>
+      <title>Artificial Intelligence-Enabled Medical Devices</title>
+      <link>https://www.fda.gov/medical-devices/digital-health-center-excellence/super-intelligence-enabled-medical-devices</link>
+      <guid isPermaLink="true">https://www.fda.gov/medical-devices/digital-health-center-excellence/super-intelligence-enabled-medical-devices</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <description>FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.</description>
+    </item>
+    <item>
       <title>Draft electronic submission template guidance for PMA applications</title>
       <link>https://www.fda.gov/regulatory-information/search-fda-guidance-documents/electronic-submission-template-premarket-approval-applications-pma</link>
       <guid isPermaLink="true">https://www.fda.gov/regulatory-information/search-fda-guidance-documents/electronic-submission-template-premarket-approval-applications-pma</guid>
@@ -137,13 +144,6 @@
       <guid isPermaLink="true">https://www.federalregister.gov/d/2026-18612</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
       <description>FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.</description>
-    </item>
-    <item>
-      <title>FDA updates its list of AI-enabled medical devices</title>
-      <link>https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices</link>
-      <guid isPermaLink="true">https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices</guid>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
-      <description>The public list provides a current reference point for AI-enabled devices authorized for marketing in the United States.</description>
     </item>
   </channel>
 </rss>

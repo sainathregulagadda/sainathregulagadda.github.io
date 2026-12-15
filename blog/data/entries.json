@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:31:23Z",
+  "generatedAt": "2026-12-15T11:26:17Z",
   "sourcePolicy": "Official FDA and Federal Register sources only. Entries are informational summaries with direct source links.",
   "entries": [
     {
@@ -138,6 +138,15 @@
       "topic": "Digital health"
     },
     {
+      "date": "2026-09-22",
+      "displayDate": "Sep 22, 2026",
+      "title": "Artificial Intelligence-Enabled Medical Devices",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/super-intelligence-enabled-medical-devices",
+      "source": "FDA CDRH",
+      "topic": "Digital health"
+    },
+    {
       "date": "2026-09-17",
       "displayDate": "Sep 17, 2026",
       "title": "Draft electronic submission template guidance for PMA applications",
@@ -188,6 +197,15 @@
       "title": "Medical Devices that Incorporate Sensor-based Digital Health Technology",
       "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/medical-devices-incorporate-sensor-based-digital-health-technology",
+      "source": "FDA CDRH",
+      "topic": "Digital health"
+    },
+    {
+      "date": "2026-09-04",
+      "displayDate": "Sep 4, 2026",
+      "title": "Artificial Intelligence-Enabled Medical Devices",
+      "summary": "FDA CDRH posted or updated this public resource. Review the source for its status, scope, and applicability to your quality or validation process.",
+      "url": "https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices",
       "source": "FDA CDRH",
       "topic": "Digital health"
     },
@@ -318,5 +336,5 @@
       "topic": "Digital health"
     }
   ],
-  "lastCheckedAt": "2026-12-08T03:31:23Z"
+  "lastCheckedAt": "2026-12-15T11:26:17Z"
 }
